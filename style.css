@@ -1,0 +1,209 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+html{
+    width: 100%;
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("todo3.png");
+    background-size: contain;
+}
+.box{
+    min-height: 600px;
+    width: 30%;
+    border: none;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+     background: #1F2937;
+    box-shadow: 0 0 25px #6C63FF55;
+}
+h1{
+    font-size: 50px;
+   color:#FBBF24;
+   
+}
+.input{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ gap: 5px;
+
+}
+input{
+    background: transparent;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 8px 8px 10px rgba(5, 3, 20, 0.982);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     background: #1F2937;
+    color: #A78BFA;
+    height: 40px;
+    width: 400px;
+}
+input::placeholder {
+    color: #A78BFA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+.input i{
+    height: 40px;
+    width: 50px;
+     border: none;
+    border-radius: 50px;
+    box-shadow: 8px 8px 10px rgba(5, 3, 20, 0.982);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+    background: #6C63FF;
+    color: white;
+}
+.input i:hover {
+    background: #FBBF24;
+    color: #0B1026;
+}
+.ullist {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+     
+}
+
+
+li{
+    background: transparent;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 8px 8px 10px rgba(5, 3, 20, 0.982);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1F2937;
+    color: #FBBF24;
+    height: 35px;
+    width: 400px;
+    padding: 12px 15px;
+    margin-bottom: 5px;
+
+}
+li button{
+      height: 40px;
+    width: 50px;
+     border: none;
+    border-radius: 50px;
+    box-shadow: 8px 8px 10px rgba(5, 3, 20, 0.982);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background: #6C63FF;
+    color: white;
+    gap: 5px;
+}
+li button:hover {
+    background: #FBBF24;
+    color: #0B1026;
+}
+
+
+
+.ullist li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.ullist li span {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.ullist li button {
+    flex-shrink: 0;
+}
+
+
+
+@media(max-width : 600px){
+    *{
+    padding: 0%;
+    margin: 0%;
+   }
+   html{
+    width: 100%;
+  }
+    body{
+        width: 100%;
+        background-image: url("todomob.png");
+        background-size: cover;
+
+        display: flex;
+       justify-content: center;
+        align-items: center;
+
+    }
+    .box{
+        width: 80%;
+        height: 400px;
+
+    }
+    .input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   gap: 5px;
+   }
+   input{
+    width:250px;
+   }
+   li{
+     width:250px;
+   }
+   li button{
+    width: 30px;
+   }
+
+
+
+   .ullist li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.ullist li span {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.ullist li button {
+    flex-shrink: 0;
+}
+}
